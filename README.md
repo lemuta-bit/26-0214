@@ -1,28 +1,96 @@
 # 26-0214
-# Smart Greenhouse Management System
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Greenhouse Management System</title>
+</head>
+<body>
 
-## Project Description
-This project is a simple greenhouse management website created using HTML. It helps greenhouse owners keep records of crops, monitor greenhouse conditions, and manage daily activities.
+    <h1>Smart Greenhouse Management System</h1>
 
-## Objectives
-- Record crop information
-- Track planting and harvesting dates
-- Monitor temperature and humidity
-- Manage irrigation schedules
-- Improve greenhouse productivity
+    <hr>
 
-## Pages
-### Home Page
-Welcome to Moli's green house management system where we offer record keeping and help you monitor your greenhouse congitions and manage daily activities of your crops.
+    <h2>Home Page</h2>
 
-### Crop Records Page
-Tomatoes /br/ Corriander
+    <p>
+        Welcome to the Smart Greenhouse Management System. This website helps
+        greenhouse owners manage crops, monitor greenhouse conditions, and
+        maintain accurate farming records. Our goal is to improve productivity
+        and support sustainable farming practices.
+    </p>
 
-### Monitoring Page
-Shows greenhouse conditions such as temperature and humidity.
+    <h3>Our Services</h3>
+    <ul>
+        <li>Crop Monitoring</li>
+        <li>Planting and Harvest Tracking</li>
+        <li>Greenhouse Record Management</li>
+        <li>Farmer Support and Communication</li>
+    </ul>
 
-### Contact Page
-Allows users to contact the greenhouse manager.
+    <hr>
 
-## Author
-Lemuta Lemmone
+    <h2>Crop Records</h2>
+
+    <table border="1">
+        <tr>
+            <th>Crop Name</th>
+            <th>Planting Date</th>
+            <th>Harvest Date</th>
+            <th>Status</th>
+        </tr>
+
+        <tr>
+            <td>Tomatoes</td>
+            <td>01 June 2026</td>
+            <td>30 August 2026</td>
+            <td>Growing</td>
+        </tr>
+
+        <tr>
+            <td>Cucumbers</td>
+            <td>15 May 2026</td>
+            <td>20 July 2026</td>
+            <td>Growing</td>
+        </tr>
+
+        <tr>
+            <td>Lettuce</td>
+            <td>20 May 2026</td>
+            <td>10 July 2026</td>
+            <td>Ready for Harvest</td>
+        </tr>
+
+        <tr>
+            <td>Spinach</td>
+            <td>10 June 2026</td>
+            <td>15 August 2026</td>
+            <td>Growing</td>
+        </tr>
+    </table>
+
+    <h3>Greenhouse Conditions</h3>
+
+    <p>Temperature: 25°C</p>
+    <p>Humidity: 70%</p>
+    <p>Soil Moisture: Good</p>
+    <p>Irrigation Status: Active</p>
+
+    <hr>
+
+    <h2>Contact Us</h2>
+
+    <p><strong>Phone:</strong> 01151078914</p>
+    <p><strong>Email:</strong> molibashlemmone@gmail.com</p>
+
+    <h3>Office Hours</h3>
+
+    <p>Monday - Friday: 8:00 AM - 5:00 PM</p>
+    <p>Saturday: 9:00 AM - 1:00 PM</p>
+    <p>Sunday: Closed</p>
+
+    <hr>
+
+    <p>&copy; 2026 Smart Greenhouse Management System</p>
+
+</body>
+</html>
