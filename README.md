@@ -1,5 +1,4 @@
 # 26-0214
-<!DOCTYPE html>
 <html>
 <head>
     <title>Smart Greenhouse Management System</title>
