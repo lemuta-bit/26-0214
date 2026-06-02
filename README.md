@@ -13,10 +13,10 @@ This project is a simple greenhouse management website created using HTML. It he
 
 ## Pages
 ### Home Page
-Provides an introduction to the greenhouse management system.
+Welcome to Moli's green house management system where we offer record keeping and help you monitor your greenhouse congitions and manage daily activities of your crops.
 
 ### Crop Records Page
-Displays information about crops grown in the greenhouse.
+Tomatoes /br/ Corriander
 
 ### Monitoring Page
 Shows greenhouse conditions such as temperature and humidity.
